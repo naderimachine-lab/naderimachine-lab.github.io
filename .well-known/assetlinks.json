@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "ir.naderi.estimate",
+    "sha256_cert_fingerprints": ["EA:79:D1:68:2C:96:8A:08:90:9B:41:05:D5:DD:01:81:EC:1B:53:3C:05:42:15:D9:B4:DC:C2:AF:31:E6:BB:8A"]
+  }
+}]
